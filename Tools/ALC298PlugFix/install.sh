@@ -15,7 +15,7 @@ trap cleanup EXIT
 if xcode-select -p >/dev/null 2>&1 && command -v clang >/dev/null 2>&1; then
   echo "Compiling alc298plugfix from source..."
   clang -O2 -Wall -Wextra \
-    -framework IOKit -framework CoreFoundation \
+    -framework IOKit -framework CoreFoundation -framework CoreAudio \
     "${SRC_FILE}" -o "${TMP_BIN}"
   BIN_SRC="${TMP_BIN}"
 elif [ -x "${PREBUILT_BIN}" ]; then
