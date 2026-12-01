@@ -570,10 +570,10 @@
 				<key>AAPL,slot-name</key>
 				<string>Internal@0,31,3</string>
 				<key>alc-delay</key>
-				<integer>1000</integer>
+				<integer>500</integer>
 				<key>alc-layout-id</key>
 				<data>
-				SAAAAA==
+				DwAAAA==
 				</data>
 				<key>alc-verbs</key>
 				<data>
@@ -583,7 +583,7 @@
 				<string>Audio Controller</string>
 				<key>layout-id</key>
 				<data>
-				SAAAAA==
+				DwAAAA==
 				</data>
 				<key>model</key>
 				<string>Realtek ALC298 (Dell XPS 15 7590)</string>
@@ -2070,7 +2070,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-wegnoegpu agdpmod=vit9696 -igfxblt igfxonln=1 alcid=72 alcdelay=1000 alcverbs=1 -alcbeta -lilubetaall -no_compat_check -ibtcompatbeta shda-lang=en</string>
+				<string>keepsyms=1 -wegnoegpu agdpmod=vit9696 -igfxblt igfxonln=1 alcid=15 alcdelay=500 alcverbs=1 -alcbeta -lilubetaall -no_compat_check -ibtcompatbeta shda-lang=en</string>
 				<key>csr-active-config</key>
 				<data>
 				AwgAAA==
