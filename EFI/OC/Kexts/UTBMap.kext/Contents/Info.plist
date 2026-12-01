@@ -64,6 +64,17 @@
 						AgAAAA==
 						</data>
 					</dict>
+					<key>HS04</key>
+					<dict>
+						<key>#comment</key>
+						<string>M.2 WLAN / Bluetooth (Internal)</string>
+						<key>UsbConnector</key>
+						<integer>255</integer>
+						<key>port</key>
+						<data>
+						BAAAAA==
+						</data>
+					</dict>
 					<key>HS05</key>
 					<dict>
 						<key>#comment</key>
@@ -75,6 +86,17 @@
 						BQAAAA==
 						</data>
 					</dict>
+					<key>HS07</key>
+					<dict>
+						<key>#comment</key>
+						<string>Internal USB Device (Bluetooth / Fingerprint)</string>
+						<key>UsbConnector</key>
+						<integer>255</integer>
+						<key>port</key>
+						<data>
+						BwAAAA==
+						</data>
+					</dict>
 					<key>HS12</key>
 					<dict>
 						<key>#comment</key>
@@ -84,6 +106,17 @@
 						<key>port</key>
 						<data>
 						DAAAAA==
+						</data>
+					</dict>
+					<key>HS14</key>
+					<dict>
+						<key>#comment</key>
+						<string>Internal Bluetooth Fallback (CNL-H PCH)</string>
+						<key>UsbConnector</key>
+						<integer>255</integer>
+						<key>port</key>
+						<data>
+						DgAAAA==
 						</data>
 					</dict>
 					<key>SS01</key>
